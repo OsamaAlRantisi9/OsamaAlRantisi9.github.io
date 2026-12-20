@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Osama Alrantisi, Full-Stack Developer in Amman</title>
+<meta name="description" content="Full-stack developer in Amman, Jordan. React, Node.js, React Native and SQL. Co-founder and only developer of Dirs (dirsapp.com).">
+<meta property="og:title" content="Osama Alrantisi, Full-Stack Developer">
+<meta property="og:description" content="I build web and mobile products, from the database to the screen.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://osamaalrantisi9.github.io/img/dirs-landing.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2314233b'/><text x='16' y='22' font-family='Arial' font-weight='700' font-size='15' text-anchor='middle' fill='%23f2cb4a'>OA</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;800&display=swap">
+<style>
+:root{--bg:#fff;--soft:#eff4fa;--ink:#14233b;--mut:#51617a;--line:#d4deea;--blue:#1f56a0;--btn:#1f56a0;--mark:#f2cb4a;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1828;--soft:#152338;--ink:#e9eff7;--mut:#a3b3c9;--line:#2a3b55;--blue:#8db8f2;--btn:#2b68bb;--mark:#b8901a}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 "Albert Sans","Segoe UI",system-ui,sans-serif}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--blue);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--mark);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{line-height:1.15;text-wrap:balance}
+h2{font-size:clamp(1.7rem,3.2vw,2.3rem);font-weight:800;letter-spacing:-.02em}
+h3{font-size:1.15rem;font-weight:600}
+section{padding:76px 0}
+.soft{background:var(--soft)}
+.lede{color:var(--mut);max-width:62ch;margin-top:12px}
+
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px}
+nav a{color:var(--ink);text-decoration:none;font-weight:500}
+nav .me{font-weight:800}
+nav ul{display:flex;gap:24px;list-style:none}
+nav li a{display:block;padding:10px 0}
+nav a:hover{color:var(--blue)}
+
+.hero{padding:72px 0 84px}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.08fr;gap:56px;align-items:center}
+h1{font-size:clamp(2.2rem,4.7vw,3.5rem);font-weight:800;letter-spacing:-.03em}
+mark{color:inherit;background:linear-gradient(transparent 66%,var(--mark) 66%,var(--mark) 92%,transparent 92%)}
+.hero p{color:var(--mut);margin-top:20px;max-width:48ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;padding:12px 20px;border-radius:8px;border:1px solid var(--line);color:var(--ink);font-weight:600;text-decoration:none}
+.btn:hover{border-color:var(--blue)}
+.btn.main{background:var(--btn);border-color:var(--btn);color:#fff}
+.btn.main:hover{filter:brightness(1.12)}
+.shots{position:relative;padding:0 0 44px 0}
+.shots .web{border:1px solid var(--line);border-radius:12px;width:94%}
+.shots .phone{position:absolute;right:0;bottom:0;width:25%;border:5px solid #14233b;border-radius:20px;box-shadow:0 14px 30px rgba(12,26,50,.28)}
+
+.job{display:grid;grid-template-columns:190px 1fr;gap:8px 32px;padding:26px 0;border-top:1px solid var(--line)}
+.jobs{margin-top:30px;border-bottom:1px solid var(--line)}
+.when{color:var(--mut)}
+.org{color:var(--blue);font-weight:500}
+.job p:last-child{color:var(--mut);margin-top:8px;max-width:66ch}
+
+.steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:34px;counter-reset:s}
+.steps li{border-top:3px solid var(--blue);padding-top:14px}
+.steps p,.choices p{color:var(--mut);margin-top:6px}
+.deep{display:grid;grid-template-columns:270px 1fr;gap:64px;margin-top:60px;align-items:start}
+.chart{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}
+figcaption{color:var(--mut);font-size:.875rem;margin-top:10px}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:32px 40px}
+.after{margin-top:40px;color:var(--mut);max-width:70ch}
+
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:32px}
+.card{border:1px solid var(--line);border-radius:12px;padding:24px;display:flex;flex-direction:column}
+.card .tech{color:var(--mut);font-size:.95rem;margin-top:4px}
+.card .text{margin:12px 0 18px}
+.card .links{margin-top:auto;display:flex;gap:20px;font-weight:600}
+
+dl{display:grid;grid-template-columns:190px 1fr;margin-top:28px}
+dt,dd{padding:13px 0;border-top:1px solid var(--line)}
+dt{font-weight:600}dd{color:var(--mut)}
+
+footer{background:#14233b;color:#fff;padding:72px 0}
+footer p{color:#c3d0e2;margin-top:12px}
+footer .btn{border-color:#4a5f80;color:#fff}
+footer .btn.main{background:#f2cb4a;border-color:#f2cb4a;color:#14233b}
+footer small{display:block;margin-top:44px;color:#a3b3c9}
+footer small a{color:inherit}
+
+@media (max-width:860px){
+  section{padding:56px 0}.hero{padding:44px 0 56px}
+  .hero .wrap,.deep,.projects{grid-template-columns:1fr}
+  .hero .wrap{gap:40px}.deep{gap:36px;margin-top:44px}.chart{max-width:250px}
+  .steps,.choices{grid-template-columns:1fr}
+  .job,dl{grid-template-columns:1fr}dt{padding-bottom:0}dd{border:0;padding-top:2px}
+}
+@media (max-width:560px){nav ul{gap:16px;font-size:.95rem}nav .me{display:none}nav .wrap{justify-content:center}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="wrap">
+  <a class="me" href="#top">Osama Alrantisi</a>
+  <ul><li><a href="#experience">Experience</a></li><li><a href="#dirs">Dirs</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li></ul>
+</div></nav>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <div>
+    <h1 id="headline">I build web and mobile products, <mark>from the database to the screen.</mark></h1>
+    <p id="pitch">I'm Osama Alrantisi, a full-stack developer in Amman. I co-founded Dirs, a live dental care platform, and I'm its only developer. I also worked on a real project at Orange Innovation Hub.</p>
+    <div class="btns">
+      <a class="btn main" href="Osama_Alrantisi_CV.pdf" download>Download CV</a>
+      <a class="btn" href="https://github.com/OsamaAlRantisi9">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/osama-alrantisi-a605b5241">LinkedIn</a>
+    </div>
+  </div>
+  <div class="shots">
+    <img class="web" src="img/dirs-landing.jpg" width="1280" height="711" alt="Dirs home page on a computer">
+    <img class="phone" src="img/dirs-phone.jpg" width="520" height="1066" alt="Dirs clinics page on a phone">
+  </div>
+</div></div>
+
+<section id="experience" class="soft"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="jobs">
+    <article class="job"><p class="when">Nov 2026 – Dec 2026</p><div>
+      <h3>Full-Stack Developer Intern</h3><p class="org">Orange Innovation Hub, Orange Jordan</p>
+      <p>Two months on a real project with a team. I built interface pages and components, and worked on the server side and the database behind them. The project itself is confidential.</p></div></article>
+    <article class="job"><p class="when">May 2026 – Present</p><div>
+      <h3>Co-Founder and Full-Stack Developer</h3><p class="org">Dirs</p>
+      <p>I built the web app, the mobile app, the API and the admin console, and I run them in production.</p></div></article>
+    <article class="job"><p class="when">2023 – 2024</p><div>
+      <h3>MERN Stack Trainee</h3><p class="org">DOT Jordan, UNICEF-funded program</p>
+      <p>Built web apps with React, Node.js, Express and MongoDB in team projects.</p></div></article>
+    <article class="job"><p class="when">Graduated 2026</p><div>
+      <h3>Bachelor of Computer Information Systems</h3><p class="org">University of Jordan</p></div></article>
+  </div>
+</div></section>
+
+<section id="dirs"><div class="wrap">
+  <h2>Dirs connects patients with dental students</h2>
+  <p class="lede">Dental students need real patients to graduate. Patients need supervised care and often don't know that university clinics offer it. Dirs brings the two together. <a href="https://dirsapp.com">Visit dirsapp.com</a></p>
+  <ol class="steps">
+    <li><h3>The patient describes the problem</h3><p>No account needed. They pass a short emergency check, answer a few questions and tap the tooth that hurts.</p></li>
+    <li><h3>Fixed rules choose the route</h3><p>AI helps ask the questions. It never decides where the case goes. Each university's own protocol does that.</p></li>
+    <li><h3>The right student books it</h3><p>Students see only the cases that fit their year and requirements, and book against the clinic's schedule.</p></li>
+  </ol>
+  <div class="deep">
+    <figure><div class="chart"><img src="img/dirs-tooth-chart.jpg" width="520" height="820" loading="lazy" alt="Tooth chart with two teeth selected"></div>
+      <figcaption>The tooth chart patients tap. Outlines adapted from <a href="https://github.com/biomathcode/react-odontogram">react-odontogram</a> (MIT).</figcaption></figure>
+    <div>
+      <div class="choices">
+        <div><h3>Two requests, one student</h3><p>Two urgent cases could claim the same student at the same moment. Checking and saving now happen in one step, so the second request is refused.</p></div>
+        <div><h3>Each university sees only its own data</h3><p>Admins, students and cases stay inside their university. The audit found gaps here before launch, and I closed them.</p></div>
+        <div><h3>It keeps working when AI is down</h3><p>The AI step has a time limit and a fallback, so a slow model never blocks a patient.</p></div>
+        <div><h3>Arabic and English, on web and mobile</h3><p>Full right-to-left layouts, with chat and notifications in both languages.</p></div>
+      </div>
+      <p class="after">Before launch I directed a QA and security audit. It found 17 issues. I fixed 15, each covered by a test, and kept 2 low-risk ones by design. The code is private, but you can <a href="https://github.com/OsamaAlRantisi9/dirs">read the full case study on GitHub</a>.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="projects" class="soft"><div class="wrap">
+  <h2>Projects with public code</h2>
+  <div class="projects" id="cards">
+    <article class="card" data-for="mobile"><h3>Kalimat</h3><p class="tech">React, SASS, Firebase</p>
+      <p class="text">Flashcards for people learning Arabic. Words you miss come back sooner, and the review logic is covered by unit tests.</p>
+      <p class="links"><a href="https://kalimat-ddd34.web.app">Try Kalimat</a><a href="https://github.com/OsamaAlRantisi9/kalimat">Code</a></p></article>
+    <article class="card" data-for="database"><h3>Inventory and sales orders</h3><p class="tech">SQL Server, T-SQL</p>
+      <p class="text">An order database that can't sell the same stock twice. It comes with stored procedures, tests and a backup I restored to check it.</p>
+      <p class="links"><a href="https://github.com/OsamaAlRantisi9/sql-inventory-orders">Code</a></p></article>
+    <article class="card" data-for="database"><h3>Dirs booking API</h3><p class="tech">C#, ASP.NET Core, SQL Server</p>
+      <p class="text">The booking part of Dirs, rebuilt while learning .NET. In the test, 20 people book one slot at once and exactly one succeeds.</p>
+      <p class="links"><a href="https://github.com/OsamaAlRantisi9/dirs-booking-api">Code</a></p></article>
+    <article class="card"><h3>Therapy booking API</h3><p class="tech">PHP, Laravel, MySQL</p>
+      <p class="text">Built while learning Laravel. Session booking with signed payment messages, where a repeated message is never applied twice.</p>
+      <p class="links"><a href="https://github.com/OsamaAlRantisi9/therapy-booking-api">Code</a></p></article>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>What I work with</h2>
+  <dl>
+    <dt>Front end</dt><dd>React, Redux Toolkit, JavaScript, TypeScript, SASS, Bootstrap</dd>
+    <dt>Back end</dt><dd>Node.js, Express.js, REST APIs, Socket.io, JWT</dd>
+    <dt>Mobile</dt><dd>React Native, Expo</dd>
+    <dt>Databases</dt><dd>MongoDB, SQL Server, Firebase Firestore</dd>
+    <dt>Testing and tools</dt><dd>Jest, Supertest, Vitest, Git, GitHub Actions, Docker</dd>
+    <dt>Learning now</dt><dd>C#, ASP.NET Core</dd>
+  </dl>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h2>Hiring a developer?</h2>
+  <p>Send me an email and tell me about the role.</p>
+  <div class="btns">
+    <a class="btn main" href="mailto:osama1492003@gmail.com">osama1492003@gmail.com</a>
+    <a class="btn" href="https://www.linkedin.com/in/osama-alrantisi-a605b5241">LinkedIn</a>
+  </div>
+  <small>Section layout inspired by <a href="https://github.com/RyanFitzgerald/devportfolio">devportfolio</a> (MIT).</small>
+</div></footer>
+
+<script>
+// Share a tailored link with ?for=mobile or ?for=database. Without it, the page shows the full-stack view.
+const views = {
+  mobile: ['I build mobile apps with React Native, <mark>and the API behind them.</mark>',
+    "I'm Osama Alrantisi, a developer in Amman. I built the React Native app for Dirs, a live dental care platform, with chat, push notifications and full Arabic support."],
+  database: ['I design databases <mark>that keep the data correct.</mark>',
+    "I'm Osama Alrantisi, a developer in Amman. I work with SQL Server and MongoDB, and I built the data layer behind Dirs, a live dental care platform."]
+};
+const role = new URLSearchParams(location.search).get('for');
+if (Object.hasOwn(views, role)) {
+  document.getElementById('headline').innerHTML = views[role][0];
+  document.getElementById('pitch').textContent = views[role][1];
+  const cards = document.getElementById('cards');
+  cards.prepend(...cards.querySelectorAll(`[data-for="${role}"]`));
+}
+</script>
+</body>
+</html>
